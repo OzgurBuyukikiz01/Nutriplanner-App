@@ -1,0 +1,237 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background-color: #E4F1AC; /* Very light green background */
+}
+
+/* Navbar */
+.nav-container {
+    width: 100%;
+    height: 5rem;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+}
+
+.logo {
+    width: 10rem;
+    height: auto;
+}
+
+.nav-container .nav-main a {
+    color: rgb(151, 188, 117);
+    border-right: 2px solid rgb(177, 204, 149); /* Soft green border */
+    padding: 5px 10px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: white; /* Soft pastel green */
+    margin: 0 1rem;
+}
+
+.nav-main {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+/* Column container */
+.column-container {
+    width: 100%;
+    padding: 1rem;
+    overflow-y: auto;
+    height: calc(100vh - 5rem);
+    background-color: #E4F1AC; /* Light green with a hint of yellow */
+    display: flex;
+}
+
+.column-container .column {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 20%;
+    backdrop-filter: blur(5px);
+    background-color: #A7D477; /* Soft pastel green */
+    overflow-y: scroll;
+}
+
+.column-container .column a {
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background-color 0.3s;
+    position: relative;
+}
+
+.column-container .column a:hover {
+    background-color: #7FA85A; /* Lighter green on hover */
+}
+
+.column-container .column a i {
+    margin-left: 10px;
+    color: white; /* Soft pastel green for icons */
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.column-container .column a:hover i {
+    opacity: 1;
+}
+
+/* Login button */
+.login-btn {
+    margin-left: auto;
+    padding: 0.5rem 1.5rem;
+    background-color: #A7D477;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+
+.login-btn:hover {
+    background-color: #7FA85A; /* Darker green on hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.login-btn:active {
+    background-color: #659A49; /* Even darker green for active state */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    transform: translateY(2px);
+}
+
+
+/* Right container */
+.right-container {
+    width: 50%;
+    padding: 1rem;
+    display: flex;
+    margin-left: 10%;
+    justify-content: center;
+    align-items: center;
+    background-color: #A7D477; /* Darker green background */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Search bar */
+.search-container {
+    width: 100%;
+    padding: 1rem;
+    border-bottom: 1px solid #A7D477; /* Soft green border */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#search-bar {
+    width: 80%;
+    padding: 0.5rem;
+    font-size: 1rem;
+    border: 1px solid rgb(177, 204, 149); /* Soft green border */
+    border-radius: 5px;
+}
+
+/* Vegetable buttons */
+.vegetable-button {
+    background-color: #7FA85A; /* Lighter green for buttons */
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+.vegetable-button:hover {
+    background-color: #659A49; /* Darker green on hover */
+}
+
+/* Selected vegetables */
+#selected-vegetables {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 0 10px;
+}
+
+.selected-vegetable {
+    background-color: #F4A9C8; /* Soft pastel green */
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.selected-vegetable:hover {
+    background-color: rgb(151, 188, 117); /* Darker green on hover */
+}
+
+.selected-vegetable .remove-icon {
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+/* Navbar icon */
+.nav-container .nav-main i {
+    display: flex;
+    position: relative;
+    right: 35px;
+}
+
+#magnifying {
+    color: white;
+    display: flex;
+    padding: 5px;
+}
+
+/* Opacity effect on hover */
+#fliphome, #flipabout, #flipcontact, #flipfaq {
+    opacity: 0;
+    transition: opacity 0.5s ease-in;
+}
+
+#Home:hover + #fliphome {
+    opacity: 1;
+}
+
+#About:hover + #flipabout {
+    opacity: 1;
+}
+
+#Contact:hover + #flipcontact {
+    opacity: 1;
+}
+
+#FAQ:hover + #flipfaq {
+    opacity: 1;
+}

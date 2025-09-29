@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NutriPlanner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <script src="https://kit.fontawesome.com/b3d0ce759a.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="nav-container">
+      <div class="nav-main">
+        <img src="{{ url_for('static', filename='logo.jpg') }}" alt="logo" class="logo" />
+        <a href="#" id="Home">Home</a>
+        <a href="#" id="About">About</a>
+        <a href="#" id="Contact">Contact</a>
+        <a href="#" id="FAQ">F.A.Q</a>
+      </div>
+      <button class="login-btn">
+        <a href="{{ url_for('login') }}">Login / Register</a>
+      </button>
+    </div>
+
+    <div class="column-container">
+      <div class="column"></div>
+      <div class="right-container">
+        <div class="search-container">
+          <input
+            type="text"
+            id="search-bar"
+            placeholder="Search for a vegetable..."
+          />
+          <a href="#"
+            ><i class="fa-solid fa-magnifying-glass" id="magnifying"></i
+          ></a>
+        </div>
+        <div id="selected-vegetables" class="vegetables-container"></div>
+      </div>
+      <div id="recipes-container"></div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>

@@ -1,0 +1,187 @@
+{
+    "data": [
+        {
+            "name": "Pancakes",
+            "ingredients": [
+                "flour",
+                "milk",
+                "eggs",
+                "sugar",
+                "baking powder"
+            ],
+            "instructions": "Mix all ingredients and cook on a griddle.",
+            "category": "breakfast",
+            "cooking_time": 15,
+            "vegan": false,
+            "gluten_free": false,
+            "calories": 350
+        },
+        {
+            "name": "Vegan Pancakes",
+            "ingredients": [
+                "almond flour",
+                "almond milk",
+                "sugar",
+                "baking powder",
+                "vanilla extract"
+            ],
+            "instructions": "Mix ingredients and cook on a non-stick pan.",
+            "category": "breakfast",
+            "cooking_time": 15,
+            "vegan": true,
+            "gluten_free": true,
+            "calories": 250
+        },
+        {
+            "name": "Chickpea Salad",
+            "ingredients": [
+                "chickpeas",
+                "cucumber",
+                "tomatoes",
+                "red onion",
+                "parsley",
+                "lemon juice",
+                "olive oil"
+            ],
+            "instructions": "Mix all ingredients in a bowl.",
+            "category": "lunch",
+            "cooking_time": 10,
+            "vegan": true,
+            "gluten_free": true,
+            "calories": 200
+        },
+        {
+            "name": "Classic Spaghetti Bolognese",
+            "ingredients": [
+                "spaghetti",
+                "ground beef",
+                "onion",
+                "garlic",
+                "tomato paste",
+                "olive oil",
+                "parmesan cheese",
+                "salt",
+                "pepper"
+            ],
+            "instructions": "Cook spaghetti. Sauté onion and garlic, add beef, then tomato paste. Combine with pasta and top with cheese.",
+            "category": "dinner",
+            "cooking_time": 25,
+            "vegan": false,
+            "gluten_free": false,
+            "calories": 600
+        },
+        {
+            "name": "Vegan Brownies",
+            "ingredients": [
+                "flour",
+                "cocoa powder",
+                "sugar",
+                "baking soda",
+                "almond milk",
+                "coconut oil",
+                "vanilla extract"
+            ],
+            "instructions": "Mix dry and wet ingredients separately, combine, and bake at 180°C until set.",
+            "category": "dessert",
+            "cooking_time": 30,
+            "vegan": true,
+            "gluten_free": false,
+            "calories": 350
+        },
+        {
+            "name": "Beef Steak with Mashed Potatoes",
+            "ingredients": [
+                "beef steak",
+                "potatoes",
+                "butter",
+                "milk",
+                "salt",
+                "pepper",
+                "garlic",
+                "herbs"
+            ],
+            "instructions": "Cook steak to preference. Boil and mash potatoes with butter and milk. Serve together.",
+            "category": "dinner",
+            "cooking_time": 30,
+            "vegan": false,
+            "gluten_free": true,
+            "calories": 700
+        },
+        {
+            "name": "Lentil Soup",
+            "ingredients": [
+                "lentils",
+                "carrots",
+                "celery",
+                "onion",
+                "garlic",
+                "vegetable broth",
+                "olive oil",
+                "spices"
+            ],
+            "instructions": "Sauté vegetables in olive oil, add lentils and broth, simmer until soft, and blend partially.",
+            "category": "dinner",
+            "cooking_time": 40,
+            "vegan": true,
+            "gluten_free": true,
+            "calories": 250
+        },
+        {
+            "name": "Chocolate Chip Cookies",
+            "ingredients": [
+                "flour",
+                "butter",
+                "sugar",
+                "brown sugar",
+                "eggs",
+                "vanilla extract",
+                "chocolate chips",
+                "baking soda",
+                "salt"
+            ],
+            "instructions": "Mix dry and wet ingredients separately, combine, add chocolate chips, and bake at 180°C.",
+            "category": "dessert",
+            "cooking_time": 20,
+            "vegan": false,
+            "gluten_free": false,
+            "calories": 250
+        },
+        {
+            "name": "Grilled Vegetables",
+            "ingredients": [
+                "zucchini",
+                "eggplant",
+                "bell peppers",
+                "olive oil",
+                "balsamic vinegar",
+                "salt",
+                "pepper"
+            ],
+            "instructions": "Brush vegetables with oil and vinegar, season with salt and pepper, and grill until tender.",
+            "category": "appetizer",
+            "cooking_time": 20,
+            "vegan": true,
+            "gluten_free": true,
+            "calories": 150
+        },
+        {
+            "name": "Avocado Pasta",
+            "ingredients": [
+                "pasta",
+                "avocado",
+                "garlic",
+                "lemon juice",
+                "olive oil",
+                "basil",
+                "salt",
+                "pepper"
+            ],
+            "instructions": "Blend avocado, garlic, lemon juice, and basil. Toss cooked pasta with the sauce.",
+            "category": "dinner",
+            "cooking_time": 15,
+            "vegan": true,
+            "gluten_free": false,
+            "calories": 500
+ }
+]
+}
